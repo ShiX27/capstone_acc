@@ -2,20 +2,51 @@
 
 ## Project Overview
 
-## Contributors
+## Team Members
 Simi Chakravarty, Xiangyu Shi, Eyram Golo
 
-| # | Analysis Question | Focus |
+## Data Source URLs
+torvik_ratings = 'https://barttorvik.com/2027_team_results.csv'
+espn_scoreboards = 'https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard'
+espn_summaries = 'https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary'
+
+## How to Run
+1. Clone or download this repository.
+2. Open `notebooks/team_notebook.ipynb` in Google Colab or Jupyter Notebook.
+3. Make sure the notebook can access the `data/` folder in the repository. The Data Setup section automatically clones the repository if the data folder is not available.
+4. Install the required Python libraries if they are not already available.
+5. Select **Restart and Run All** to reproduce the data extraction, transformation, SQLite database creation, question analyses, visualizations, and API section.
+   
+By default, the notebook uses the saved ESPN JSON files to ensure reproducibility. To collect new ESPN data, set `UPDATE_ESPN = True` in the **ESPN Daily Scoreboards** section.
+
+## Notebook Structure
+
+## Analytical Questions
+
+
+| # | Analytical Question | Focus |
 |---|---|---|
 
 ## Reflection Questions
 We also answered these reflection questions to evaluate our analyses and teamwork throughout this project.
 
-| # | Reflection Question | Focus | Answer |
+| # | Focus | Reflection Questions | Answer |
 |---|---|---|---|
+| 1 | The crosswalk | Which names failed to match, how did you fix them, and what would have happened to your answers if one ACC school had gone unmatched? |After normalizing team names by converting all names to lowercase, removing leading and trailing spaces, replacing “state” with “st,” removing periods and apostrophes, and replacing hyphens with spaces, we found that 10 ESPN team names failed to match with Torvik team names. These teams were Adams State, American University, Long Island University, Loyola Maryland, Miami, Ole Miss, SE Louisiana, Texas A&M-Corpus Christi, UAlbany, and UConn. To fix these unmatched names, we first searched for possible Torvik matches using keywords from each unmatched ESPN team name. For Adams State, no Torvik team names contained the word “Adams.” We found that Adams State is a Division II school, while the Torvik dataset only contains Division I teams. American University was listed as “American” in Torvik, Long Island University was listed as “LIU,” and Loyola Maryland was listed as “Loyola MD.” For Miami, we found two possible matches: “Miami FL” and “Miami OH.” We searched for the ESPN team ID 2390 on the ESPN website and confirmed that it referred to Miami FL. For Ole Miss, we found that it is the nickname for the University of Mississippi, which was listed as “Mississippi” in Torvik. SE Louisiana was listed as “Southeastern Louisiana,” and Texas A&M-Corpus Christi was listed as “Texas A&M Corpus Chris.” Finally, UAlbany and UConn were listed as “Albany” and “Connecticut,” respectively. Thus, we manually matched nine teams by creating a dictionary with the ESPN team IDs as keys and their corresponding Torvik team names as values. We decided to remove the unmatched team, Adams State, from the crosswalk because it is a Division II school and is not an ACC member. After this step, all remaining teams were successfully matched. If one ACC school had gone unmatched, our pipeline could have treated it as two different teams in the ESPN and Torvik datasets. We would not have been able to compare its winning percentage with its efficiency margin (Q1) or its raw efficiency with Torvik's adjusted efficiency (Q4). The missing rating could also have affected our calculations of average opponent Barthag (Q2) and reduced the number of games used to evaluate how well Torvik ratings predict game winners (Q6). As a result, our answers would have been incomplete and potentially inaccurate.|
+| 2 | A Pipeline Decision | Choose one decision, such as how you handled unrated opponents, how you estimated possessions, or how you assigned game dates. What else could you have done, and how might your results have changed? | We identified one unrated opponent, Adams State, which is a Division II school and does not have a Torvik rating. We found one finished game against this opponent (California vs. Adams State). During the data transformation process, we decided to keep this game because the game result is still useful for calculating the total number of games played and each team’s win-loss record in our analysis. Another option would have been to remove the game against Adams State. If we had removed this game, California’s total number of games played would have decreased by one, changing its win-loss record and winning percentage in Q1. In Q2, its number of distinct opponents and unrated opponents would have decreased by one. We might have had different results for California’s close-game statistics and performance trend in Q3, possessions per game and raw offensive and defensive efficiency in Q4, and leading scorer and their share of team points in Q5. Therefore, we decided to keep this game so that our results could accurately reflect all the games California had played. |
+| 3 | Trust | If your pipeline ran automatically every morning for the rest of the season, what would break first, and how would you find out? |If our pipeline ran automatically every morning for the rest of the season with ESPN data updates enabled, building the Torvik-ESPN crosswalk would likely break first. As more games are played, new opponents may appear in the ESPN data, and their team names may be written differently from those in the Torvik data. Our current `manual_matches` dictionary only includes the teams we have identified and manually matched so far, so new teams might remain unmatched. To identify this problem, we could check the number and names of unmatched ESPN teams after each run. In addition to our existing assert statements, we could add another assert statement to check for new unmatched ESPN teams after manual matching, excluding known unrated opponents. If any new unmatched teams were found, the pipeline would raise an error message listing their names. We would then need to inspect these team names, update our keyword list to find possible Torvik matches, and update our `manual_matches` dictionary. |
+| 4 | Your numbers and Torvik's | Describe a place where your own calculation and Torvik's rating told different stories. Which did you believe, and why? | One place where our calculation told a different story from the Torvik ratings was regarding the strength of a team’s schedule. For example, our calculation of average opponent Barthag suggested that North Carolina was ranked second across the ACC for the toughest schedule. However, the Torvik strength of schedule ranking indicated that it was fourth, suggesting that it had an easier schedule than our ranking. Between the two rankings, we would believe our calculation over the Torvik ranking if solely evaluating the average strength of the opponents that a team faced, as it is a direct measurement of average opponent Barthag scores. However, one limitation of our approach would be that we used opponent ratins from the latest Torvik snapshot rather than their ratings at the time that each game was played. Since opponents could improve or decline in Barthag throughout the season, their current ratings may not represent the level of competition that North Carolina actually went up against during each game. Therefore, while we believe our calculation is useful for comparing the current average strength of opponents, Torvik's measure may provide a more comprehensive assessment of schedule difficulty, as the Torvik strength of schedule ranking may assess additional factors than our rankings. |
+| 5 | Teamwork | How did your team divide the work, and what would you change with another week? | The team divided the workload by assigning different sections of the data pipeline and two research questions to each member. Xiangyu worked on downloading the Torvik CSV files, building the name crosswalk, filtering finished games, converting game times from UTC to Eastern time, and answering questions 1 and 6. Simi worked on creating the SQLite schema, loading the data into SQLite, developing the API, and answering questions 2 and 5. Eyram worked on downloading ESPN scoreboards and game summaries, processing game and player box scores, and answering questions 3 and 4. Each member was also responsible for creating one visualization, with Eyram creating an additional visualization. We also divided the reflection questions among team members. The team communicated through group chats and Zoom meetings to plan tasks, discuss challenges, and share progress. Members also sent reminders and checked in with one another to ensure everyone stayed on track. Although most assigned sections were completed independently, the team collaborated when addressing issues that affected the entire notebook. With an additional week, the team could have spent more time reviewing each other's code, testing the entire pipeline, and discussing the results collectively. This would have helped identify potential errors earlier, improve everyone's understanding of the overall project, and ensure consistency across the analysis and written explanations. |
+
 
 ## API
-API_URL = 'https://simchak.pythonanywhere.com/docs'
+API_URL = ''
+
+API routes
+|---|---|
+
+## Presentation Link
+presentation_link = ''
 
 ## Repository Structure
 ```text
@@ -36,11 +67,3 @@ capstone_acc/
 | File | Format | Description |
 |---|---|---|
 
-## How to Run
-1. Clone or download this repository.
-2. Open `notebooks/team_notebook.ipynb` in Google Colab or Jupyter Notebook.
-3. Make sure the notebook can access the `data/` folder in the repository. The Data Setup section automatically clones the repository if the data folder is not available.
-4. Install the required Python libraries if they are not already available.
-5. Select **Restart and Run All** to reproduce the data extraction, transformation, SQLite database creation, question analyses, visualizations, and API section.
-   
-By default, the notebook uses the saved ESPN JSON files to ensure reproducibility. To collect new ESPN data, set `UPDATE_ESPN = True` in the **ESPN Daily Scoreboards** section.
