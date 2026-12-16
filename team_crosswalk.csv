@@ -1,0 +1,168 @@
+espn_id,espn_name,team,conf
+222,Villanova,Villanova,BE
+87,Notre Dame,Notre Dame,ACC
+57,Florida,Florida,SEC
+2390,Miami,Miami FL,ACC
+150,Duke,Duke,ACC
+349,Army,Army,Pat
+97,Louisville,Louisville,ACC
+236,Chattanooga,Chattanooga,SC
+228,Clemson,Clemson,ACC
+56,Stetson,Stetson,ASun
+153,North Carolina,North Carolina,ACC
+2717,Western Carolina,Western Carolina,SC
+183,Syracuse,Syracuse,ACC
+2441,New Haven,New Haven,NEC
+221,Pittsburgh,Pittsburgh,ACC
+2520,Rider,Rider,Metro
+152,NC State,N.C. State,ACC
+2097,Campbell,Campbell,CAA
+2567,SMU,SMU,ACC
+2582,Southern,Southern,SWAC
+25,California,California,ACC
+154,Wake Forest,Wake Forest,ACC
+2379,Maryland Eastern Shore,Maryland Eastern Shore,MEAC
+50,Florida A&M,Florida A&M,SWAC
+52,Florida State,Florida St.,ACC
+24,Stanford,Stanford,ACC
+331,Eastern Washington,Eastern Washington,BSky
+258,Virginia,Virginia,ACC
+2182,Drexel,Drexel,CAA
+259,Virginia Tech,Virginia Tech,ACC
+2154,Coppin State,Coppin St.,MEAC
+59,Georgia Tech,Georgia Tech,ACC
+2261,Hampton,Hampton,CAA
+103,Boston College,Boston College,ACC
+2681,Wagner,Wagner,NEC
+2515,Radford,Radford,BSth
+324,Coastal Carolina,Coastal Carolina,SB
+238,Vanderbilt,Vanderbilt,SEC
+2382,Mercer,Mercer,SC
+2385,Mercyhurst,Mercyhurst,NEC
+2115,Central Connecticut,Central Connecticut,NEC
+2084,Buffalo,Buffalo,MAC
+2678,VMI,VMI,SC
+111,Northeastern,Northeastern,CAA
+113,Massachusetts,Massachusetts,MAC
+290,Georgia Southern,Georgia Southern,SB
+2193,East Tennessee State,East Tennessee St.,SC
+2747,Wofford,Wofford,SC
+44,American University,American,Pat
+2653,Troy,Troy,SB
+2473,Oakland,Oakland,Horz
+2413,Morehead State,Morehead St.,OVC
+8,Arkansas,Arkansas,SEC
+248,Houston,Houston,B12
+213,Penn State,Penn St.,B10
+2454,North Florida,North Florida,ASun
+84,Indiana,Indiana,B10
+2197,Eastern Illinois,Eastern Illinois,OVC
+155,North Dakota,North Dakota,Sum
+242,Rice,Rice,Amer
+127,Michigan State,Michigan St.,B10
+2083,Bucknell,Bucknell,Pat
+2294,Iowa,Iowa,B10
+2198,Eastern Kentucky,Eastern Kentucky,UAC
+2506,Presbyterian,Presbyterian,BSth
+2751,Wyoming,Wyoming,MWC
+2127,Charleston Southern,Charleston Southern,BSth
+2504,Prairie View A&M,Prairie View A&M,SWAC
+30,USC,USC,B10
+2569,South Carolina State,South Carolina St.,MEAC
+2565,SIU Edwardsville,SIU Edwardsville,OVC
+120,Maryland,Maryland,B10
+2453,North Alabama,North Alabama,UAC
+357,Texas A&M-Corpus Christi,Texas A&M Corpus Chris,Slnd
+46,Georgetown,Georgetown,BE
+2086,Butler,Butler,BE
+116,Mount St. Mary's,Mount St. Mary's,Metro
+61,Georgia,Georgia,SEC
+2439,UNLV,UNLV,MWC
+2050,Ball State,Ball St.,MAC
+2427,UNC Asheville,UNC Asheville,BSth
+253,Southern Utah,Southern Utah,BSky
+3101,Utah Tech,Utah Tech,BSky
+235,Memphis,Memphis,Amer
+2599,St. John's,St. John's,BE
+160,New Hampshire,New Hampshire,AE
+2643,The Citadel,The Citadel,SC
+257,Richmond,Richmond,A10
+295,Old Dominion,Old Dominion,SB
+356,Illinois,Illinois,B10
+2450,Norfolk State,Norfolk St.,MEAC
+2405,Monmouth,Monmouth,CAA
+198,Oral Roberts,Oral Roberts,Sum
+300,UC Irvine,UC Irvine,BW
+164,Rutgers,Rutgers,B10
+172,Cornell,Cornell,Ivy
+108,Harvard,Harvard,Ivy
+2,Auburn,Auburn,SEC
+93,Murray State,Murray St.,MVC
+16,Sacramento State,Sacramento St.,BW
+2837,East Texas A&M,East Texas A&M,Slnd
+2352,Loyola Maryland,Loyola MD,Pat
+2363,Manhattan,Manhattan,Metro
+2739,Green Bay,Green Bay,Horz
+77,Northwestern,Northwestern,B10
+2117,Central Michigan,Central Michigan,MAC
+6,South Alabama,South Alabama,SB
+276,Marshall,Marshall,SB
+2550,Seton Hall,Seton Hall,BE
+265,Washington State,Washington St.,P12
+322,Lafayette,Lafayette,Pat
+197,Oklahoma State,Oklahoma St.,B12
+2885,NJIT,NJIT,AE
+145,Ole Miss,Mississippi,SEC
+2011,Alabama State,Alabama St.,SWAC
+2641,Texas Tech,Texas Tech,B12
+2628,TCU,TCU,B12
+201,Oklahoma,Oklahoma,SEC
+2535,Samford,Samford,SC
+264,Washington,Washington,B10
+38,Colorado,Colorado,B12
+269,Marquette,Marquette,BE
+41,UConn,Connecticut,BE
+399,UAlbany,Albany,AE
+328,Utah State,Utah St.,P12
+344,Mississippi State,Mississippi St.,SEC
+36,Colorado State,Colorado St.,P12
+139,Saint Louis,Saint Louis,A10
+130,Michigan,Michigan,B10
+99,LSU,LSU,SEC
+2116,UCF,UCF,B12
+305,DePaul,DePaul,BE
+2752,Xavier,Xavier,BE
+2633,Tennessee,Tennessee,SEC
+333,Alabama,Alabama,SEC
+2132,Cincinnati,Cincinnati,B12
+277,West Virginia,West Virginia,B12
+156,Creighton,Creighton,BE
+2210,Elon,Elon,CAA
+2016,Alcorn State,Alcorn St.,SWAC
+284,Stonehill,Stonehill,NEC
+135,Minnesota,Minnesota,B10
+2697,West Florida,West Florida,ASun
+2501,Portland,Portland,WCC
+251,Texas,Texas,SEC
+142,Missouri,Missouri,SEC
+2579,South Carolina,South Carolina,SEC
+2617,Stephen F. Austin,Stephen F. Austin,Slnd
+96,Kentucky,Kentucky,SEC
+254,Utah,Utah,B12
+245,Texas A&M,Texas A&M,SEC
+2627,Tarleton State,Tarleton St.,UAC
+2168,Dayton,Dayton,A10
+2349,UMass Lowell,UMass Lowell,AE
+2330,Le Moyne,Le Moyne,NEC
+279,Pacific,Pacific,WCC
+2065,Bethune-Cookman,Bethune Cookman,SWAC
+112358,Long Island University,LIU,NEC
+2142,Colgate,Colgate,Pat
+2636,UTSA,UTSA,Amer
+2545,SE Louisiana,Southeastern Louisiana,Slnd
+2430,UNC Greensboro,UNC Greensboro,SC
+45,George Washington,George Washington,A10
+194,Ohio State,Ohio St.,B10
+27,UC Riverside,UC Riverside,BW
+2458,Northern Colorado,Northern Colorado,BSky
+2241,Gardner-Webb,Gardner Webb,BSth
