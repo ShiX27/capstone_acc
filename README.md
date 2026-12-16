@@ -36,7 +36,7 @@ By default, the notebook uses the saved ESPN JSON files to ensure reproducibilit
 | 6 | Does the rating predict the winner? | For every game played after your first saved snapshot use the latest snapshot taken before the game to decide which team was the favorite, meaning the team with the higher Barthag. Report the share of games the favorite won and the number of games tested. A rating published after a game already reflects that game's result, which would make the favorite look more accurate than it was, so the date rule matters. This question only works if your team saves snapshots regularly from November 18 onward. |
 
 ## Reflection Questions
-We also answered these reflection questions to evaluate our analyses and teamwork throughout this project.
+We answered these reflection questions to evaluate our analyses and teamwork throughout this project.
 
 | # | Focus | Reflection Question | Answer |
 |---|---|---|---|
