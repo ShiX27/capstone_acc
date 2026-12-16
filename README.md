@@ -1,6 +1,7 @@
 # capstone_acc
 
 ## Project Overview
+In this project, we analyze the Atlantic Coast Conference (ACC) men's basketball season through the integration of team ratings and game-level statistics from Bart Torvik and ESPN data sources, examining team performance, strength of schedule, and individual player contributions across all 18 ACC programs. Using Python and SQLite, we requested and cleaned data from both sources into a crosswalk and created 6 tables that were saved in a SQLite database entitled acc.db. We then used SQL queries and data analysis to investigate several questions about team performance. To make our analysis more accessible, we developed and deployed an API using FastAPI and PythonAnywhere which contains information from the 6 tables into 5 routes: /teams, which retrieves summaries for all 18 ACC teams, /teams/{team}, which provides detailed information and the last five games for a specific team, /games?date=YYYY-MM-DD, which retrieves games played on a specified date, /matchup?a=...&b=..., which compares two ACC teams, and /leaders?stat=points, which identifies leading players based on performance.
 
 ## Team Members
 Simi Chakravarty, Xiangyu Shi, Eyram Golo
