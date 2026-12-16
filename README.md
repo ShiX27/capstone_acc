@@ -48,10 +48,19 @@ We answered these reflection questions to evaluate our analyses and teamwork thr
 
 
 ## API
-API_URL = ''
+API_URL = 'https://simchak.pythonanywhere.com/docs'
 
-API routes
-|---|---|
+#API Routes
+
+The FastAPI application provides the following five GET routes:
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/teams` | Retrieves all 18 ACC teams and their summaries. |
+| GET | `/teams/{team}` | Retrieves detailed information and the last five games for a specific team. |
+| GET | `/games?date=YYYY-MM-DD` | Retrieves games played on a specified date. |
+| GET | `/matchup?a=...&b=...` | Compares two ACC teams using their available statistics and ratings. |
+| GET | `/leaders?stat=points` | Retrieves player leaders for a selected statistic (points, rebounds, assists, steals, or blocks). |
 
 ## Presentation Link
 presentation_link = ''
