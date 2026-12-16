@@ -7,7 +7,9 @@ Simi Chakravarty, Xiangyu Shi, Eyram Golo
 
 ## Data Source URLs
 torvik_ratings = 'https://barttorvik.com/2027_team_results.csv'
+
 espn_scoreboards = 'https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard'
+
 espn_summaries = 'https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary'
 
 ## How to Run
