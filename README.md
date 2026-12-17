@@ -93,7 +93,7 @@ capstone_acc/
    
 By default, the notebook uses the saved ESPN JSON files to ensure reproducibility. To collect new ESPN data, set `UPDATE_ESPN = True` in the **ESPN Daily Scoreboards** section.
 
-Database Tables
+## Database Tables
 
 The SQLite database (`acc.db`) contains the following six tables:
 | Table | One row per | Description |
