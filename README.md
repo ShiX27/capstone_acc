@@ -64,7 +64,7 @@ The FastAPI application provides the following five GET routes:
 | GET | `/leaders?stat=points` | Retrieves player leaders for a selected statistic (points, rebounds, assists, steals, or blocks). |
 
 ## Presentation Link
-presentation_link = ''
+presentation_link = 'https://drive.google.com/file/d/1PI5DZU1sFcxOEnBWP43fndhcllcBqEiK/view?usp=sharing'
 
 ## Repository Structure
 ```text
