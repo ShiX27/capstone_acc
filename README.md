@@ -8,7 +8,7 @@ Simi Chakravarty, Xiangyu Shi, Eyram Golo
 
 ## Data Sources
 - The CSV: Torvik's Team Ratings
-   - torvik_ratings_URL: 'https://barttorvik.com/2027_team_results.csv'
+   - torvik_ratings_URL = 'https://barttorvik.com/2027_team_results.csv'
    - Snapshot dates:
       - November 21, 2026
       - November 22, 2026
@@ -23,8 +23,8 @@ Simi Chakravarty, Xiangyu Shi, Eyram Golo
       - December 15, 2026
 
 - The API: ESPN's Public JSON
-   - ESPN scoreboards URL: 'https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard'
-   - ESPN summaries URL: 'https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary'
+   - espn_scoreboards_URL = 'https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard'
+   - espn_summaries_URL = 'https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary'
    - Data range: November 1-December 15,2026
    - Last collection date: December 15, 2026
 
@@ -34,7 +34,6 @@ capstone_acc/
 │
 ├── README.md
 ├── acc.db
-├── team_crosswalk.csv
 ├── DS2002 Capstone – ACC Reality Check.pdf
 ├── DS2002 Capstone – Getting Started Workflow.pdf
 ├── DS2002 Final Project Presentation.pptx
@@ -43,6 +42,7 @@ capstone_acc/
     └── main.py
     └── requirements.txt
 ├── data/
+    └── team_crosswalk.csv
     └── Torvik snapshots/
         └── torvik_2026-11-21.csv
         └── torvik_2026-11-22.csv
@@ -57,7 +57,7 @@ capstone_acc/
         └── torvik_2026-12-15.csv    
     └── raw/
         └── scoreboards/
-        └── summaries/
+        └── summaries/ 
 │
 └── notebooks/
     └── team_notebook.ipynb
@@ -67,9 +67,21 @@ capstone_acc/
 
 ### File Descriptions
 
-| File | Format | Description |
+| File / Folder | Format | Description |
 |---|---|---|
-
+| `README.md` | Markdown | Project overview, team members, data sources, repository structure, file description, how to run, database tables, API, analytical and reflection questions, and presentation |
+| `acc.db` | SQLite | Database used for the analysis and API |
+| `DS2002 Capstone – ACC Reality Check.pdf` | PDF | Project instructions and requirements |
+| `DS2002 Capstone – Getting Started Workflow.pdf` | PDF | Guide outlining the order of the work and providing hints for each step |
+| `DS2002 Final Project Presentation.pptx` | PowerPoint | Presentation slides covering data sources, the Transform section, SQLite, API, and key visualizations and findings for all six analytical questions |
+| `main.py` | Python | API implementation and routes |
+| `requirements.txt` | Text | List of Python packages required to run the API |
+| `team_crosswalk.csv` | CSV | Torvik-ESPN name crosswalk |
+| `Torvik snapshots/` | Folder | Contains all 11 Torvik team ratings snapshots (CSV files) |
+| `scoreboards/` | Folder | Contains all ESPN daily scoreboards from November 1 to December 15, 2026 (JSON files) |
+| `summaries/` | Folder | Contains all collected ESPN game summaries (JSON files) |
+| `team_notebook.ipynb` | Jupyter Notebook | Main Notebook containing Sources and Setup, Extract, Transform, SQLite, analytical questions, findings and visualizations, API, reflection questions and answers, and presentation link |
+| `2026-11-18 – Capstone Kickoff and First Pulls – Studio.ipynb` | Jupyter Notebook | Team formation, repository setup, and initial data collection from both sources |
 
 
 ## How to Run
@@ -107,9 +119,8 @@ We answered these reflection questions to evaluate our analyses and teamwork thr
 
 
 ## API
-API_URL = 'https://simchak.pythonanywhere.com/docs'
+API_URL =  'https://simchak.pythonanywhere.com/docs'
 
-API Routes:
 
 The FastAPI application provides the following five GET routes:
 
@@ -121,6 +132,6 @@ The FastAPI application provides the following five GET routes:
 | GET | `/matchup?a=...&b=...` | Compares two ACC teams using their available statistics and ratings. |
 | GET | `/leaders?stat=points` | Retrieves player leaders for a selected statistic (points, rebounds, assists, steals, or blocks). |
 
-## Presentation Link
+## Presentation
 presentation_link = 'https://drive.google.com/file/d/1PI5DZU1sFcxOEnBWP43fndhcllcBqEiK/view?usp=sharing'
 
