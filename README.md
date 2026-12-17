@@ -101,8 +101,7 @@ The SQLite database (`acc.db`) contains the following six tables:
 | `teams` | team | Team IDs, ESPN IDs, ESPN and Torvik team names, and ACC membership |
 | `team_crosswalk` | source name | Mapping of ESPN and Torvik team names to team IDs |
 | `ratings` | team per snapshot date | Torvik values for each collected snapshot date |
-| `games` | game | Date, start time in UTC, home and away teams, both scores, and whether the
-site was neutral |
+| `games` | game | Date, start time in UTC, home and away teams, both scores, and whether the site was neutral |
 | `team_games` | team per game | Points for and against, margin, the box score totals, and estimated
 possessions |
 | `player_games` | player per game | Minutes, points, rebounds, assists, steals, blocks, and turnovers |
