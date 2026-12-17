@@ -1,4 +1,4 @@
-# capstone_acc
+# DS2002 Capstone: ACC Reality Check
 
 ## Project Overview
 In this project, we analyze the Atlantic Coast Conference (ACC) men's basketball season through the integration of team ratings and game-level statistics from Bart Torvik and ESPN data sources, examining team performance, strength of schedule, and individual player contributions across all 18 ACC programs. Using Python and SQLite, we requested and cleaned data from both sources into a crosswalk and created 6 tables that were saved in a SQLite database entitled acc.db. We then used SQL queries and data analysis to investigate several questions about team performance. To make our analysis more accessible, we developed and deployed an API using FastAPI and PythonAnywhere which contains information from the 6 tables into 5 routes: /teams, which retrieves summaries for all 18 ACC teams, /teams/{team}, which provides detailed information and the last five games for a specific team, /games?date=YYYY-MM-DD, which retrieves games played on a specified date, /matchup?a=...&b=..., which compares two ACC teams, and /leaders?stat=points, which identifies leading players based on performance.
@@ -28,6 +28,50 @@ Simi Chakravarty, Xiangyu Shi, Eyram Golo
    - Data range: November 1-December 15,2026
    - Last collection date: December 15, 2026
 
+## Repository Structure
+```text
+capstone_acc/
+│
+├── README.md
+├── acc.db
+├── team_crosswalk.csv
+├── DS2002 Capstone – ACC Reality Check.pdf
+├── DS2002 Capstone – Getting Started Workflow.pdf
+├── DS2002 Final Project Presentation.pptx
+│
+├── api/
+    └── main.py
+    └── requirements.txt
+├── data/
+    └── Torvik snapshots/
+        └── torvik_2026-11-21.csv
+        └── torvik_2026-11-22.csv
+        └── torvik_2026-11-24.csv
+        └── torvik_2026-11-28.csv
+        └── torvik_2026-12-02.csv
+        └── torvik_2026-12-05.csv
+        └── torvik_2026-12-08.csv
+        └── torvik_2026-12-11.csv
+        └── torvik_2026-12-13.csv
+        └── torvik_2026-12-14.csv
+        └── torvik_2026-12-15.csv    
+    └── raw/
+        └── scoreboards/
+        └── summaries/
+│
+└── notebooks/
+    └── team_notebook.ipynb
+    └── scratch/
+        └── 2026-11-18 – Capstone Kickoff and First Pulls – Studio.ipynb
+```
+
+### File Descriptions
+
+| File | Format | Description |
+|---|---|---|
+
+
+
 ## How to Run
 1. Clone or download this repository.
 2. Open `notebooks/team_notebook.ipynb` in Google Colab or Jupyter Notebook.
@@ -37,7 +81,6 @@ Simi Chakravarty, Xiangyu Shi, Eyram Golo
    
 By default, the notebook uses the saved ESPN JSON files to ensure reproducibility. To collect new ESPN data, set `UPDATE_ESPN = True` in the **ESPN Daily Scoreboards** section.
 
-## Notebook Structure
 
 ## Analytical Questions
 
@@ -80,23 +123,4 @@ The FastAPI application provides the following five GET routes:
 
 ## Presentation Link
 presentation_link = 'https://drive.google.com/file/d/1PI5DZU1sFcxOEnBWP43fndhcllcBqEiK/view?usp=sharing'
-
-## Repository Structure
-```text
-capstone_acc/
-│
-├── Capstone Project Presentation.pptx
-├── README.md
-│
-├── data/
-│
-└── notebooks/
-    └── team_notebook.ipynb
-    └── scratch/
-```
-
-### File Descriptions
-
-| File | Format | Description |
-|---|---|---|
 
