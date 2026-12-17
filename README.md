@@ -6,12 +6,27 @@ In this project, we analyze the Atlantic Coast Conference (ACC) men's basketball
 ## Team Members
 Simi Chakravarty, Xiangyu Shi, Eyram Golo
 
-## Data Source URLs
-torvik_ratings = 'https://barttorvik.com/2027_team_results.csv'
+## Data Sources
+- The CSV: Torvik's Team Ratings
+   - torvik_ratings_URL: 'https://barttorvik.com/2027_team_results.csv'
+   - Snapshot dates:
+      - November 21, 2026
+      - November 22, 2026
+      - November 24, 2026
+      - November 28, 2026
+      - December 2, 2026
+      - December 5, 2026
+      - December 8, 2026
+      - December 11, 2026
+      - December 13, 2026
+      - December 14, 2026
+      - December 15, 2026
 
-espn_scoreboards = 'https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard'
-
-espn_summaries = 'https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary'
+- The API: ESPN's Public JSON
+   - ESPN scoreboards URL: 'https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard'
+   - ESPN summaries URL: 'https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary'
+   - Data range: November 1-December 15,2026
+   - Last collection date: December 15, 2026
 
 ## How to Run
 1. Clone or download this repository.
